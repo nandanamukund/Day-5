@@ -1,0 +1,31 @@
+.product-card{
+    background:#1e293b;
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.3s;
+    width:320px;
+    box-shadow:0 4px 20px rgba(0,0,0,0.3);
+}
+
+.product-card:hover{
+    transform:translateY(-10px);
+}
+
+.card-image{
+    height:220px;
+    background:#334155;
+}
+
+.card-body{
+    padding:20px;
+}
+
+.product-title{
+    color:white;
+    margin-bottom:10px;
+}
+
+.product-description{
+    color:#cbd5e1;
+    margin-bottom:20px;
+}

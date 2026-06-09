@@ -1,1 +1,49 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0f172a;
+    color:white;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+.main-content{
+    min-height:100vh;
+}
+
+.section-title{
+    font-size:2.5rem;
+    font-weight:bold;
+    color:#8b5cf6;
+    margin-bottom:20px;
+}
+
+.gradient-btn{
+    background:linear-gradient(45deg,#7c3aed,#06b6d4);
+    border:none;
+    padding:12px 25px;
+    color:white;
+    border-radius:10px;
+    transition:0.3s;
+    font-weight:600;
+}
+
+.gradient-btn:hover{
+    transform:scale(1.05);
+}
+
+.custom-card{
+    background:#1e293b;
+    border:none;
+    border-radius:15px;
+    color:white;
+}

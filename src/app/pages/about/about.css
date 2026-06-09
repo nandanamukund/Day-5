@@ -1,0 +1,12 @@
+.about-text{
+    line-height:2;
+    font-size:1.1rem;
+    color:#cbd5e1;
+}
+
+.accordion-item{
+    margin-bottom:15px;
+    border:none;
+    border-radius:10px;
+    overflow:hidden;
+}
